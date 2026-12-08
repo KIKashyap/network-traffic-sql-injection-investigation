@@ -1,4 +1,4 @@
-Network Traffic Analysis and SQL Injection Attack Investigation
+#Network Traffic Analysis and SQL Injection Attack Investigation
 A packet-level investigation of captured network traffic using Wireshark, focused on HTTP communication, SQL injection test activity, and potential exposure of login-related information.
 Project overview
 This project documents the analysis of a captured packet file. The investigation examines:
